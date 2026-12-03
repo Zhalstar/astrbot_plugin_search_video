@@ -90,6 +90,7 @@
     "is_save": {
         "description": "是否保存视频",
         "type": "bool",
-        "hint": "保存路径为data/plugins_data/astrbot_plugin_search_video"
+        "hint": "保存路径为data/plugins_data/astrbot_plugin_search_video",
+        "default": false
     }
 }
